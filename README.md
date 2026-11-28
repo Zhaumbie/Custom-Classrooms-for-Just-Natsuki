@@ -45,7 +45,7 @@ Frankly put, there are too many good replacement classrooms out there for you to
 - Add any classroom.nats file to the Characters folder.
 - Once successful the first time, she'll point out the new Extras option.
 
-**Making your own classroom?** See the quick tutorial. (In progress.) (If you already have the files, it's dead simple and takes under a minute.)
+**Making your own classroom?** [See this tutorial.](https://github.com/Zhaumbie/Custom-Classrooms-for-Just-Natsuki/wiki/Making-a-Classroom-Gift) If you already have the files, it's dead simple and takes under a minute.
 
 ---
 
@@ -60,7 +60,7 @@ Frankly put, there are too many good replacement classrooms out there for you to
 7. After the gift scene, go to Extras → **Want to change your classroom?** and give the new room a look.
 
 ## Frequently Asked Questions
-Wanted to cover all the angles, so I wrote a whole other page for that. (In progress)
+Wanted to cover all the angles, so [I wrote a whole other page for that.](https://github.com/Zhaumbie/Custom-Classrooms-for-Just-Natsuki/wiki/Custom-Classrooms-FAQ)
 
 ---
 
